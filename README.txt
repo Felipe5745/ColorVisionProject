@@ -1,16 +1,16 @@
 DESCRIPTION
 This program checks whether two colors can be told apart by a person with
 a specific type of color blindness. The user enters two colors as RGB
-values and chooses a type of color blindness. The program estimates how
+values and enters their type of color blindness. The program estimates how
 bright each color appears to that type of viewer and compares the two. If
 the difference is large enough, the program reports good color contrast.
 If not, it reports poor contrast and recommends colors from a built-in
 palette that would work better with the first color.
 
 COLOR BLINDNESS TYPES
-  P - Protanopia (difficulty seeing red)
-  D - Deuteranopia (difficulty seeing green)
-  T - Tritanopia (difficulty seeing blue)
+  P - Protanopia
+  D - Deuteranopia
+  T - Tritanopia
 
 
 INPUT
