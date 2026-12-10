@@ -2,10 +2,12 @@
 #define COLORPALETTE_H
 
 #include <string>
-
+using namespace std;
 struct Color {
-    std::string name;
-    int r, g, b;
+    string name;
+    int r;
+    int g;
+    int b;
 };
 
 #endif
